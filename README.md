@@ -22,7 +22,7 @@
 
 Setting up a development environment from scratch is tedious and error-prone. **Autobot** eliminates that friction by automating the entire process with a single script.
 
-Just run it, pick your stack, and let Autobot handle the rest — installing packages, configuring tools, and verifying every installation so you know exactly what succeeded and what didn't.
+Just run it, pick your stack, and let Autobot handle the rest by installing packages, configuring tools, and verifying every installation so you know exactly what succeeded and what didn't.
 
 Built for **Ubuntu / WSL (Windows Subsystem for Linux)**.
 
